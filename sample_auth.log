@@ -1,0 +1,5 @@
+May 19 15:20:01 server sshd[12345]: Failed password for invalid user bob from 192.168.1.100 port 22 ssh2
+May 19 15:21:05 server sshd[12346]: Accepted password for user admin from 192.168.1.50 port 22 ssh2
+May 19 15:22:10 server sshd[12347]: Failed password for user root from 192.168.1.200 port 22 ssh2
+May 19 15:23:15 server sshd[12348]: Connection closed by authenticating user admin from 192.168.1.50 port 22 ssh2
+May 19 15:24:20 server sshd[12349]: Failed password for invalid user test from 192.168.1.150 port 22 ssh2
